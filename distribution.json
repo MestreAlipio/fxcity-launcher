@@ -1,0 +1,42 @@
+{
+    "cache": [],
+    "cacheMode": [],
+    "projectName": "FX CITY RP",
+    "packageName": "com.fxcity.mobile",
+    "versionHash": "fx100",
+    "rss": "https://githubusercontent.com",
+    "cdnCache": "https://githubusercontent.com",
+    "cdnLauncher": "https://github.com",
+    "filesContinue": ["settings.ini", "gta_sa.set", "svconfig.ini"],
+    "launcher": {
+        "appVersion": "1.0.0",
+        "name": "FX_CITY.apk",
+        "hash": "",
+        "mtime": 1735689600,
+        "bytes": 0
+    },
+    "servers": [
+        {
+            "id": 1,
+            "show": true,
+            "version": "1.0",
+            "icon": "https://githubusercontent.com",
+            "events": [
+                {
+                    "title": "FX CITY v1.0",
+                    "style": "blue"
+                },
+                {
+                    "title": "Bonus Inicial",
+                    "style": "red"
+                }
+            ],
+            "slot": 100,
+            "bonus": true,
+            "name": "FX CITY ROLEPLAY - 01",
+            "description": "Servidor Oficial Brasileiro",
+            "address": "124.198.128.200:7009",
+            "sampVersion": "0.3.7"
+        }
+    ]
+}
