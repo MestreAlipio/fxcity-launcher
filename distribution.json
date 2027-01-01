@@ -1,12 +1,20 @@
 {
-    "cache": [],
+    "cache": [
+        {
+            "id": 1,
+            "name": "GTASAMP10.b",
+            "path": "",
+            "bytes":[195584],
+            "gpu": ""
+        }
+    ],
     "cacheMode": [],
     "projectName": "FX CITY RP",
     "packageName": "com.fxcity.mobile",
-    "versionHash": "fx100",
-    "rss": "https://githubusercontent.com",
-    "cdnCache": "https://githubusercontent.com",
-    "cdnLauncher": "https://github.com",
+    "versionHash": "fx101",
+    "rss": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/news.json",
+    "cdnCache": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main",
+    "cdnLauncher": "https://github.com/MestreAlipio/fxcity-launcher/releases/download/v1.0.0",
     "filesContinue": ["settings.ini", "gta_sa.set", "svconfig.ini"],
     "launcher": {
         "appVersion": "1.0.0",
@@ -20,7 +28,7 @@
             "id": 1,
             "show": true,
             "version": "1.0",
-            "icon": "https://githubusercontent.com",
+            "icon": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/logo.png"
             "events": [
                 {
                     "title": "FX CITY v1.0",
