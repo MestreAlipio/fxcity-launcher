@@ -3,7 +3,7 @@
         {
             "id": 1,
             "name": "GTASAMP10.b",
-            "path": "",
+            "path": "main",
             "bytes":[195584],
             "gpu": ""
         }
@@ -13,7 +13,7 @@
     "packageName": "com.fxcity.mobile",
     "versionHash": "fx101",
     "rss": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/news.json",
-    "cdnCache": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main",
+    "cdnCache": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads",
     "cdnLauncher": "https://github.com/MestreAlipio/fxcity-launcher/releases/download/v1.0.0",
     "filesContinue": ["settings.ini", "gta_sa.set", "svconfig.ini"],
     "launcher": {
