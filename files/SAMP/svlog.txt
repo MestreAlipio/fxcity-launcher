@@ -1,0 +1,249 @@
+[dbg:render:init] : module initializing...
+[dbg:render:init] : module initialized
+[dbg:samp:init] : module initializing...
+[dbg:samp:init] : module initialized
+[sv:dbg:network:init] : module initializing...
+[sv:dbg:network:init] : module initialized
+[sv:dbg:playback:init] : module initializing...
+[sv:dbg:playback:init] : module initialized
+[sv:dbg:playback:bassinithook] : module loading...
+[sv:dbg:playback:bassinithook] : calling function BASS_Init(device:-1, freq:48000, flags:0x6)...
+[sv:dbg:playback:bassinithook] : module loaded
+[dbg:samp:load] : module loading...
+[dbg:samp:load] : module loaded
+[dbg:raknet:client:connect] : connecting to game server '51.79.161.204:7777'...
+[dbg:raknet:client:connect] : connected
+[sv:dbg:network:connect] : raknet connecting... (version:11;micro:1)
+[sv:dbg:network:serverInfo] : connecting to voiceserver '51.79.161.204:59402'...
+[sv:dbg:plugin:creategstream] : stream(0x1f6515c8), color(0xafafafaa), name(Global)
+[sv:dbg:plugin:addkey] : keyid(0x5a)
+[dbg:keyfilter] : adding key (0x5a)
+[sv:dbg:plugin:addkey] : keyid(0x42)
+[dbg:keyfilter] : adding key (0x42)
+[sv:dbg:plugin:addkey] : keyid(0x31)
+[dbg:keyfilter] : adding key (0x31)
+[sv:dbg:plugin:addkey] : keyid(0x32)
+[dbg:keyfilter] : adding key (0x32)
+[sv:dbg:plugin:addkey] : keyid(0x49)
+[dbg:keyfilter] : adding key (0x49)
+[sv:dbg:plugin:addkey] : keyid(0x4d)
+[dbg:keyfilter] : adding key (0x4d)
+[sv:dbg:network:pluginInit] : plugin init packet (bitrate:24000;mute:0)
+[sv:dbg:record:init] : module initializing...
+[sv:dbg:record:init] : device detect [ id(0) enabled(1) loopback(0) name(Default) type(0x0) ]
+[sv:dbg:record:init] : device detect [ id(1) enabled(1) loopback(0) name(Camcorder) type(0x0) ]
+[sv:dbg:record:init] : module initialized
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409e3a00), dist(20.00), player(60), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409efe38), dist(50.00), player(60), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41030900), dist(50.00), player(61), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41038070), dist(50.00), player(42), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x409e3a00)
+[sv:dbg:plugin:deletestream] : stream(0x409efe38)
+[sv:dbg:plugin:deletestream] : stream(0x41030900)
+[sv:dbg:plugin:deletestream] : stream(0x41038070)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4104ef48), dist(50.00), player(51), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x4104ef48)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409ec280), dist(50.00), player(12), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410222a8), dist(50.00), player(21), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410333a8), dist(50.00), player(7), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41052b00), dist(50.00), player(53), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41034d40), dist(50.00), player(66), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41030078), dist(50.00), player(35), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41039a08), dist(50.00), player(67), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4103e6d0), dist(50.00), player(49), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x4103e6d0)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4103e6d0), dist(50.00), player(49), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41021a20), dist(20.00), player(21), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409eb170), dist(20.00), player(12), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x4103e6d0)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4104ef48), dist(50.00), player(51), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a1cad8), dist(50.00), player(11), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a1c250), dist(20.00), player(11), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41046f50), dist(20.00), player(51), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4105d5a0), dist(50.00), player(43), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:deletestream] : stream(0x409eb170)
+[sv:dbg:plugin:deletestream] : stream(0x41021a20)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41053388), dist(20.00), player(43), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x41046f50)
+[sv:dbg:stream:push] : channel 0xa7ccf000 for player 11 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:11)
+[sv:dbg:plugin:deletestream] : stream(0x41053388)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:2;expPack:1)
+[sv:dbg:channel:push] : playing channel (speaker:11)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410277f8), dist(20.00), player(47), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x4105d5a0)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:12;expPack:11)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41046f50), dist(20.00), player(51), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410344b8), dist(20.00), player(66), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:87;expPack:84)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:90;expPack:89)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4105ef38), dist(50.00), player(45), color(0xaa3333aa), name(Mega)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:97;expPack:96)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41054498), dist(20.00), player(45), color(0xffff0000), name(Local)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:119;expPack:118)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41051168), dist(20.00), player(53), color(0xffff0000), name(Local)
+[sv:dbg:stream:push] : channel 0xa7ca4000 for player 53 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:53)
+[sv:dbg:channel:push] : playing channel (speaker:53)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:142;expPack:141)
+[sv:dbg:channel:push] : lost packet to channel (speaker:11) (pack:161;expPack:159)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4105d5a0), dist(50.00), player(43), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41054498)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41053388), dist(20.00), player(43), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x82937c8), dist(50.00), player(23), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x82915a8), dist(20.00), player(23), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x4105ef38)
+[sv:dbg:plugin:deletestream] : stream(0x82915a8)
+[sv:dbg:plugin:deletestream] : stream(0x41046f50)
+[sv:dbg:plugin:deletestream] : stream(0x82937c8)
+[sv:dbg:plugin:deletestream] : stream(0x409ec280)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409ec280), dist(50.00), player(12), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41030078)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41046f50), dist(20.00), player(51), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x410277f8)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410277f8), dist(20.00), player(47), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x41046f50)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:deletestream] : stream(0x410277f8)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41042288), dist(50.00), player(40), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410444a8), dist(50.00), player(44), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41042288)
+[sv:dbg:plugin:deletestream] : stream(0x410444a8)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4103e6d0), dist(50.00), player(49), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:deletestream] : stream(0x4103e6d0)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a1c250), dist(20.00), player(37), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a1cad8), dist(50.00), player(37), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410244c8), dist(50.00), player(18), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41021198), dist(50.00), player(3), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41021198)
+[sv:dbg:stream:push] : channel 0xae9be000 for player 37 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:37)
+[sv:dbg:channel:push] : playing channel (speaker:37)
+[sv:dbg:plugin:deletestream] : stream(0x410244c8)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x410244c8), dist(50.00), player(18), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41021198), dist(50.00), player(3), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a22028), dist(50.00), player(41), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4102ef68), dist(50.00), player(29), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:channel:push] : lost packet to channel (speaker:37) (pack:77;expPack:76)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:deletestream] : stream(0x4102ef68)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a18698), dist(50.00), player(38), color(0xaa3333aa), name(Mega)
+[sv:dbg:stream:push] : channel 0xa7c37000 for player 43 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:43)
+[sv:dbg:channel:push] : playing channel (speaker:43)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4102ef68), dist(50.00), player(29), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41046f50), dist(20.00), player(51), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409efe38), dist(50.00), player(60), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41046f50)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41020910), dist(20.00), player(3), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:deletestream] : stream(0x40a18698)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409e4b10), dist(50.00), player(11), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x4102ef68)
+[sv:dbg:plugin:deletestream] : stream(0x409efe38)
+[sv:dbg:stream:push] : channel 0xafddb000 for player 3 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:3)
+[sv:dbg:channel:push] : playing channel (speaker:3)
+[sv:dbg:plugin:deletestream] : stream(0x409ec280)
+[sv:dbg:stream:push] : channel 0xafddb000 was occupied by player 3 (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:3)
+[sv:dbg:channel:push] : playing channel (speaker:3)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41043398), dist(50.00), player(27), color(0xaa3333aa), name(Mega)
+[sv:dbg:channel:push] : lost packet to channel (speaker:3) (pack:149;expPack:148)
+[sv:dbg:channel:push] : late packet to channel (speaker:3) (pack:148;expPack:150)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a217a0), dist(20.00), player(41), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:deletestream] : stream(0x41043398)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41043398), dist(50.00), player(27), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41043398)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41043398), dist(50.00), player(27), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41043398)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41043398), dist(50.00), player(27), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41043398)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a1a8b8), dist(50.00), player(34), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409efe38), dist(50.00), player(60), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409ec280), dist(50.00), player(12), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a197a8), dist(20.00), player(34), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:deletestream] : stream(0x40a197a8)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:plugin:deletestream] : stream(0x409efe38)
+[sv:dbg:plugin:deletestream] : stream(0x409ec280)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41046f50), dist(20.00), player(51), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x41046f50)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4102ef68), dist(50.00), player(29), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4103e6d0), dist(50.00), player(49), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x4102ef68)
+[sv:dbg:plugin:deletestream] : stream(0x40a1a8b8)
+[sv:dbg:plugin:deletestream] : stream(0x4104ef48)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41035e50), dist(20.00), player(49), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41021a20), dist(20.00), player(21), color(0xffff0000), name(Local)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:stream:push] : channel 0xc0f9d000 for player 66 created (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:66)
+[sv:dbg:channel:push] : playing channel (speaker:66)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x41028080), dist(50.00), player(47), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x409ea060), dist(50.00), player(64), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x409ea060)
+[sv:dbg:plugin:deletestream] : stream(0x41035e50)
+[sv:dbg:stream:push] : channel 0xafddb000 was occupied by player 3 (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:3)
+[sv:dbg:channel:push] : playing channel (speaker:3)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a16478), dist(50.00), player(9), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x41021a20)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a16d00), dist(20.00), player(9), color(0xffff0000), name(Local)
+[sv:dbg:plugin:deletestream] : stream(0x4103e6d0)
+[sv:dbg:plugin:deletestream] : stream(0x41028080)
+[sv:dbg:channel:push] : lost packet to channel (speaker:3) (pack:89;expPack:88)
+[sv:dbg:channel:push] : late packet to channel (speaker:3) (pack:88;expPack:90)
+[sv:dbg:stream:push] : channel 0xafddb000 was occupied by player 3 (stream:Local)
+[sv:dbg:channel:push] : init channel (speaker:3)
+[sv:dbg:channel:push] : playing channel (speaker:3)
+[sv:dbg:plugin] : activation key(90) pressed
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x4103e6d0), dist(50.00), player(49), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x40a217a0)
+[sv:dbg:plugin:deletestream] : stream(0x40a22028)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a217a0), dist(20.00), player(41), color(0xffff0000), name(Local)
+[sv:dbg:plugin:createlstreamatplayer] : stream(0x40a22028), dist(50.00), player(41), color(0xaa3333aa), name(Mega)
+[sv:dbg:plugin:deletestream] : stream(0x40a217a0)
+[sv:dbg:plugin:deletestream] : stream(0x40a22028)
+[sv:dbg:plugin:deletestream] : stream(0x4103e6d0)
+[sv:dbg:plugin] : activation key(90) released
+[sv:dbg:record:stoprecording] : channel recording stoped
+[sv:dbg:plugin:deletestream] : stream(0x40a16d00)

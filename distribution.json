@@ -1,50 +1,2955 @@
 {
-    "cache": [
-        {
-            "id": 1,
-            "name": "GTASAMP10.b",
-            "path": "main",
-            "bytes":[195584],
-            "gpu": ""
-        }
-    ],
-    "cacheMode": [],
-    "projectName": "FX CITY RP",
-    "packageName": "com.fxcity.mobile",
-    "versionHash": "fx101",
-    "rss": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/news.json",
-    "cdnCache": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads",
-    "cdnLauncher": "https://github.com/MestreAlipio/fxcity-launcher/releases/download/v1.0.0",
-    "filesContinue": ["settings.ini", "gta_sa.set", "svconfig.ini"],
-    "launcher": {
-        "appVersion": "1.0.0",
-        "name": "FX_CITY.apk",
-        "hash": "",
-        "mtime": 1735689600,
-        "bytes": 0
+  "cache": [
+    {
+      "id": 1,
+      "name": "Adjustable.cfg",
+      "path": "",
+      "bytes": [
+        1566
+      ],
+      "gpu": ""
     },
-    "servers": [
+    {
+      "id": 1,
+      "name": "anim.img",
+      "path": "anim",
+      "bytes": [
+        10942464
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "cuts.img",
+      "path": "anim",
+      "bytes": [
+        16029696
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "ped.ifp",
+      "path": "anim",
+      "bytes": [
+        1433248
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "AudioEventHistory.txt",
+      "path": "audio/CONFIG",
+      "bytes": [
+        114056
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "BankLkup.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        8520
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "BankSlot.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        216902
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "EventVol.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        45402
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "PakFiles.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        468
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "SOUNDINF.DAT",
+      "path": "audio/CONFIG",
+      "bytes": [
+        746760
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "StrmPaks.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        272
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "TrakLkup.dat",
+      "path": "audio/CONFIG",
+      "bytes": [
+        23064
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "TRKHEAD.DAT",
+      "path": "audio/CONFIG",
+      "bytes": [
+        15506696
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "FEET.osw",
+      "path": "audio/SFX",
+      "bytes": [
+        138118
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "FEET.osw.idx",
+      "path": "audio/SFX",
+      "bytes": [
+        1220
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "GENRL.osw",
+      "path": "audio/SFX",
+      "bytes": [
+        9362373
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "GENRL.osw.idx",
+      "path": "audio/SFX",
+      "bytes": [
+        20868
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "PAIN_A.osw",
+      "path": "audio/SFX",
+      "bytes": [
+        3247335
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "PAIN_A.osw.idx",
+      "path": "audio/SFX",
+      "bytes": [
+        12836
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "AA.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "AA.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        1522
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "ADVERTS.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3516982
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "ADVERTS.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        1591
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "AMBIENCE.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        22719112
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "AMBIENCE.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        924
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "BEATS.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        9415375
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "BEATS.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        234
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "CH.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "CH.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        2994
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "CO.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "CO.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3569
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "CR.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 14,
+      "name": "CR.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3592
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 15,
+      "name": "CUTSCENE.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        301175
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 16,
+      "name": "CUTSCENE.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3247
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 17,
+      "name": "DS.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 18,
+      "name": "DS.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        4121
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 19,
+      "name": "HC.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 20,
+      "name": "HC.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        2649
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 21,
+      "name": "MH.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 22,
+      "name": "MH.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3500
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 23,
+      "name": "MR.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 24,
+      "name": "MR.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3385
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 25,
+      "name": "NJ.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 26,
+      "name": "NJ.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        2994
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 27,
+      "name": "RE.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 28,
+      "name": "RE.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3707
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 29,
+      "name": "RG.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 30,
+      "name": "RG.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        3914
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 31,
+      "name": "TK.osw",
+      "path": "audio/STREAMS",
+      "bytes": [
+        15462
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 32,
+      "name": "TK.osw.idx",
+      "path": "audio/STREAMS",
+      "bytes": [
+        2327
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 52,
+      "name": "CINFO.BIN",
+      "path": "",
+      "bytes": [
+        634084
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "360Default1280x720.cfg",
+      "path": "data",
+      "bytes": [
+        10898
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "360Default960x720.cfg",
+      "path": "data",
+      "bytes": [
+        10888
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "animgrp.dat",
+      "path": "data",
+      "bytes": [
+        3096
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "ar_stats.dat",
+      "path": "data",
+      "bytes": [
+        3593
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "carcols.dat",
+      "path": "data",
+      "bytes": [
+        15361
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "cargrp.dat",
+      "path": "data",
+      "bytes": [
+        3909
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "carmods.dat",
+      "path": "data",
+      "bytes": [
+        8763
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "clothes.dat",
+      "path": "data",
+      "bytes": [
+        5317
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "colorcycle.dat",
+      "path": "data",
+      "bytes": [
+        13612
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "Cop.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4908
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "Fireman.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4435
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "GangMbr.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        6194
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "Indoors.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        2809
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "MISSION.grp",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        2758
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "m_empty.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        982
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "m_norm.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4142
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "m_plyr.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        2000
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "m_steal.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        3663
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "m_tough.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        3980
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "m_weak.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4062
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "RANDOM.grp",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4623
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "RANDOM.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4142
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 14,
+      "name": "RANDOM2.grp",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        4623
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 15,
+      "name": "R_Norm.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        6450
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 16,
+      "name": "R_Tough.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        6378
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 17,
+      "name": "R_Weak.ped",
+      "path": "data/Decision/Allowed",
+      "bytes": [
+        6289
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 18,
+      "name": "PedEvent.txt",
+      "path": "data/Decision",
+      "bytes": [
+        1298
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 28,
+      "name": "default.dat",
+      "path": "data",
+      "bytes": [
+        577
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 29,
+      "name": "default.ide",
+      "path": "data",
+      "bytes": [
+        4679
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 30,
+      "name": "fonts.dat",
+      "path": "data",
+      "bytes": [
+        3576
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 31,
+      "name": "furnitur.dat",
+      "path": "data",
+      "bytes": [
+        16480
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 32,
+      "name": "gridref.dat",
+      "path": "data",
+      "bytes": [
+        1498
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 33,
+      "name": "gta.dat",
+      "path": "data",
+      "bytes": [
+        3776
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 34,
+      "name": "handling.cfg",
+      "path": "data",
+      "bytes": [
+        64532
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 35,
+      "name": "info.zon",
+      "path": "data",
+      "bytes": [
+        28139
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 36,
+      "name": "map.zon",
+      "path": "data",
+      "bytes": [
+        436
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "Audiozon.ipl",
+      "path": "data/maps",
+      "bytes": [
+        10802
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "countn2.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        35439
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "countn2.ipl",
+      "path": "data/maps/country",
+      "bytes": [
+        41665
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "countrye.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        34529
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "countrye.ipl",
+      "path": "data/maps/country",
+      "bytes": [
+        49301
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "countryN.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        11308
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "countryN.ipl",
+      "path": "data/maps/country",
+      "bytes": [
+        14407
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "countryS.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        18450
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "countryS.ipl",
+      "path": "data/maps/country",
+      "bytes": [
+        33835
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "countryW.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        19704
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "countryw.ipl",
+      "path": "data/maps/country",
+      "bytes": [
+        35057
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "counxref.ide",
+      "path": "data/maps/country",
+      "bytes": [
+        8494
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "cull.ipl",
+      "path": "data/maps",
+      "bytes": [
+        104318
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "barriers.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        1437
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "dynamic.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        4611
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "dynamic2.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        10510
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "multiobj.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        5020
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "procobj.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        4755
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "vegepart.ide",
+      "path": "data/maps/generic",
+      "bytes": [
+        8062
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "gen_int1.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        2747
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "gen_int1.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        21074
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "gen_int2.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        10941
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "gen_int2.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        1683
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "gen_int3.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        3252
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "gen_int3.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        2091
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "gen_int4.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        2323
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "gen_int4.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        1185
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "gen_int5.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        4682
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "gen_int5.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        2988
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "gen_intb.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        5459
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "gen_intb.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        1626
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "int_cont.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        385
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 14,
+      "name": "int_cont.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        910
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 15,
+      "name": "int_LA.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        6004
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 16,
+      "name": "int_LA.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        1312
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 17,
+      "name": "int_SF.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        1260
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 18,
+      "name": "int_SF.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        1334
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 19,
+      "name": "int_veg.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        4684
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 20,
+      "name": "int_veg.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        5299
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 21,
+      "name": "propext.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        2340
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 22,
+      "name": "props.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        26326
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 23,
+      "name": "props2.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        21174
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 24,
+      "name": "savehous.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        1724
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 25,
+      "name": "savehous.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        2959
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 26,
+      "name": "stadint.ide",
+      "path": "data/maps/interior",
+      "bytes": [
+        2851
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 27,
+      "name": "stadint.ipl",
+      "path": "data/maps/interior",
+      "bytes": [
+        6299
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "LAe.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        12249
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "LAe.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        27328
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "LAe2.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        21907
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "LAe2.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        33651
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "LAhills.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        10601
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "LAhills.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        34506
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "LAn.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        11107
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "LAn.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        14264
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "LAn2.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        9565
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "LAn2.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        13185
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "LAs.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        12575
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "LAs.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        22414
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "LAs2.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        12364
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 14,
+      "name": "LAs2.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        38441
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 15,
+      "name": "LAw.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        9412
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 16,
+      "name": "LAw.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        15105
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 17,
+      "name": "LAw2.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        11060
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 18,
+      "name": "LAw2.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        18232
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 19,
+      "name": "LaWn.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        13092
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 20,
+      "name": "LaWn.ipl",
+      "path": "data/maps/LA",
+      "bytes": [
+        24330
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 21,
+      "name": "LAxref.ide",
+      "path": "data/maps/LA",
+      "bytes": [
+        10477
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "leveldes.ide",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        360
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "leveldes.ipl",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        165
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "levelmap.ide",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        3194
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "levelmap.ipl",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        4675
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "levelxre.ide",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        9897
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "seabed.ide",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        12039
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "seabed.ipl",
+      "path": "data/maps/leveldes",
+      "bytes": [
+        23342
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 75,
+      "name": "occlu.ipl",
+      "path": "data/maps",
+      "bytes": [
+        1012
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 76,
+      "name": "occluint.ipl",
+      "path": "data/maps",
+      "bytes": [
+        2338
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 77,
+      "name": "occluLA.ipl",
+      "path": "data/maps",
+      "bytes": [
+        35956
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 78,
+      "name": "occlusf.ipl",
+      "path": "data/maps",
+      "bytes": [
+        16114
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 79,
+      "name": "occluveg.ipl",
+      "path": "data/maps",
+      "bytes": [
+        17944
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 80,
+      "name": "paths.ipl",
+      "path": "data/maps",
+      "bytes": [
+        2658607
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 81,
+      "name": "paths2.ipl",
+      "path": "data/maps",
+      "bytes": [
+        2292241
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 82,
+      "name": "paths3.ipl",
+      "path": "data/maps",
+      "bytes": [
+        2428066
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 83,
+      "name": "paths4.ipl",
+      "path": "data/maps",
+      "bytes": [
+        253014
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 84,
+      "name": "paths5.ipl",
+      "path": "data/maps",
+      "bytes": [
+        457678
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "SFe.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        16224
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "SFe.ipl",
+      "path": "data/maps/SF",
+      "bytes": [
+        26707
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "SFn.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        11219
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "SFn.ipl",
+      "path": "data/maps/SF",
+      "bytes": [
+        26201
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "SFs.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        18948
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "SFs.ipl",
+      "path": "data/maps/SF",
+      "bytes": [
+        37969
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "SFSe.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        30227
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "SFSe.ipl",
+      "path": "data/maps/SF",
+      "bytes": [
+        53359
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "SFw.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        16473
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "SFw.ipl",
+      "path": "data/maps/SF",
+      "bytes": [
+        29247
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "SFxref.ide",
+      "path": "data/maps/SF",
+      "bytes": [
+        4631
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 96,
+      "name": "tunnels.ipl",
+      "path": "data/maps",
+      "bytes": [
+        3230
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "vegasE.ide",
+      "path": "data/maps/vegas",
+      "bytes": [
+        35542
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "vegasE.ipl",
+      "path": "data/maps/vegas",
+      "bytes": [
+        61084
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "VegasN.ide",
+      "path": "data/maps/vegas",
+      "bytes": [
+        23715
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "vegasN.ipl",
+      "path": "data/maps/vegas",
+      "bytes": [
+        36651
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "VegasS.ide",
+      "path": "data/maps/vegas",
+      "bytes": [
+        18656
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "vegasS.ipl",
+      "path": "data/maps/vegas",
+      "bytes": [
+        30343
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "VegasW.ide",
+      "path": "data/maps/vegas",
+      "bytes": [
+        25456
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "vegasW.ipl",
+      "path": "data/maps/vegas",
+      "bytes": [
+        49867
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "vegaxref.ide",
+      "path": "data/maps/vegas",
+      "bytes": [
+        5751
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "vegaxref.ipl",
+      "path": "data/maps/vegas",
+      "bytes": [
+        3661
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "veh_mods.ide",
+      "path": "data/maps/veh_mods",
+      "bytes": [
+        7323
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 144,
+      "name": "melee.dat",
+      "path": "data",
+      "bytes": [
+        6306
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 145,
+      "name": "object.dat",
+      "path": "data",
+      "bytes": [
+        126118
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "carrec.img",
+      "path": "data/paths",
+      "bytes": [
+        2357248
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "ROADBLOX.DAT",
+      "path": "data/paths",
+      "bytes": [
+        1304
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "tracks.dat",
+      "path": "data/paths",
+      "bytes": [
+        25474
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "tracks2.dat",
+      "path": "data/paths",
+      "bytes": [
+        1892
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "tracks3.dat",
+      "path": "data/paths",
+      "bytes": [
+        8328
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "tracks4.dat",
+      "path": "data/paths",
+      "bytes": [
+        18347
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 152,
+      "name": "ped.dat",
+      "path": "data",
+      "bytes": [
+        1276
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 153,
+      "name": "pedgrp.dat",
+      "path": "data",
+      "bytes": [
+        5792
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 154,
+      "name": "peds.ide",
+      "path": "data",
+      "bytes": [
+        33401
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 155,
+      "name": "pedstats.dat",
+      "path": "data",
+      "bytes": [
+        3604
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 156,
+      "name": "plants.dat",
+      "path": "data",
+      "bytes": [
+        9887
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 157,
+      "name": "popcycle.dat",
+      "path": "data",
+      "bytes": [
+        127108
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 158,
+      "name": "procobj.dat",
+      "path": "data",
+      "bytes": [
+        10019
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "mainV1.scm",
+      "path": "data/script",
+      "bytes": [
+        3169778
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "scriptv1.img",
+      "path": "data/script",
+      "bytes": [
+        561152
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 161,
+      "name": "shopping.dat",
+      "path": "data",
+      "bytes": [
+        46875
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 162,
+      "name": "ShopUVs.dat",
+      "path": "data",
+      "bytes": [
+        30509
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 163,
+      "name": "statdisp.dat",
+      "path": "data",
+      "bytes": [
+        7292
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 164,
+      "name": "surface.dat",
+      "path": "data",
+      "bytes": [
+        576
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 165,
+      "name": "surfaud.dat",
+      "path": "data",
+      "bytes": [
+        6530
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 166,
+      "name": "surfinfo.dat",
+      "path": "data",
+      "bytes": [
+        28106
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 167,
+      "name": "timecyc.dat",
+      "path": "data",
+      "bytes": [
+        40037
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 168,
+      "name": "TouchDefaultPhone3x2.cfg",
+      "path": "data",
+      "bytes": [
+        10912
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 169,
+      "name": "TouchDefaultPhoneWidescreen.cfg",
+      "path": "data",
+      "bytes": [
+        10924
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 170,
+      "name": "TouchDefaultTablet4x3.cfg",
+      "path": "data",
+      "bytes": [
+        10926
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 171,
+      "name": "TouchDefaultTabletWidescreen.cfg",
+      "path": "data",
+      "bytes": [
+        10923
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 172,
+      "name": "txdcut.ide",
+      "path": "data",
+      "bytes": [
+        478
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 173,
+      "name": "vehicles.ide",
+      "path": "data",
+      "bytes": [
+        21093
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 174,
+      "name": "water.dat",
+      "path": "data",
+      "bytes": [
+        70099
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 175,
+      "name": "water1.dat",
+      "path": "data",
+      "bytes": [
+        60063
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 176,
+      "name": "weapon.dat",
+      "path": "data",
+      "bytes": [
+        11602
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "arial.ttf",
+      "path": "fonts",
+      "bytes": [
+        367112
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "arial_bold.ttf",
+      "path": "fonts",
+      "bytes": [
+        352224
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "georgia.ttf",
+      "path": "fonts",
+      "bytes": [
+        219712
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "impact.ttf",
+      "path": "fonts",
+      "bytes": [
+        206784
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "palatino_linotype.ttf",
+      "path": "fonts",
+      "bytes": [
+        489884
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "quartz_ms.ttf",
+      "path": "fonts",
+      "bytes": [
+        51032
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "segoe_print.ttf",
+      "path": "fonts",
+      "bytes": [
+        172448
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "segoe_script.ttf",
+      "path": "fonts",
+      "bytes": [
+        620204
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "tahoma.ttf",
+      "path": "fonts",
+      "bytes": [
+        939280
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "webdings.ttf",
+      "path": "fonts",
+      "bytes": [
+        120560
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "wingding.ttf",
+      "path": "fonts",
+      "bytes": [
+        82180
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 240,
+      "name": "GTASAMP10.b",
+      "path": "",
+      "bytes": [
+        195000
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 241,
+      "name": "gtasatelem.set",
+      "path": "",
+      "bytes": [
+        392
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 242,
+      "name": "gta_sa.set",
+      "path": "",
+      "bytes": [
+        167
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "peds.col",
+      "path": "models/coll",
+      "bytes": [
+        21477
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "vehicles.col",
+      "path": "models/coll",
+      "bytes": [
+        1096
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "weapons.col",
+      "path": "models/coll",
+      "bytes": [
+        560
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "effects.fxp",
+      "path": "models",
+      "bytes": [
+        616708
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "MINFO.BIN",
+      "path": "models",
+      "bytes": [
+        41100
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "favorites.json",
+      "path": "SAMP",
+      "bytes": [
+        14
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "gta.dat",
+      "path": "SAMP",
+      "bytes": [
+        3789
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "handling.cfg",
+      "path": "SAMP",
+      "bytes": [
+        64532
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "jekmant_log.txt",
+      "path": "SAMP",
+      "bytes": [
+        1195
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "main.scm",
+      "path": "SAMP",
+      "bytes": [
+        96997
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "peds.ide",
+      "path": "SAMP",
+      "bytes": [
+        36369
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "SAMP.ide",
+      "path": "SAMP",
+      "bytes": [
+        89349
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "script.img",
+      "path": "SAMP",
+      "bytes": [
+        184320
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "settings.json",
+      "path": "SAMP",
+      "bytes": [
+        340
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "svlog.txt",
+      "path": "SAMP",
+      "bytes": [
+        18445
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "TIMECYC.DAT",
+      "path": "SAMP",
+      "bytes": [
+        40037
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "tracks2.dat",
+      "path": "SAMP",
+      "bytes": [
+        1
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "tracks4.dat",
+      "path": "SAMP",
+      "bytes": [
+        1
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 14,
+      "name": "vehicles.ide",
+      "path": "SAMP",
+      "bytes": [
+        21093
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 15,
+      "name": "WEAPON.dat",
+      "path": "SAMP",
+      "bytes": [
+        11585
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 263,
+      "name": "stream.ini",
+      "path": "",
+      "bytes": [
+        197
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "gta3.dxt.dat",
+      "path": "texdb/gta3",
+      "bytes": [
+        185311596
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "gta3.dxt.tmb",
+      "path": "texdb/gta3",
+      "bytes": [
+        525340
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "gta3.dxt.toc",
+      "path": "texdb/gta3",
+      "bytes": [
+        49784
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "gta3.txt",
+      "path": "texdb/gta3",
+      "bytes": [
+        792665
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "gta3.unc.tmb",
+      "path": "texdb/gta3",
+      "bytes": [
+        1457212
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "gta3.img",
+      "path": "texdb",
+      "bytes": [
+        283521024
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "gta_int.dxt.dat",
+      "path": "texdb/gta_int",
+      "bytes": [
+        13592262
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "gta_int.dxt.tmb",
+      "path": "texdb/gta_int",
+      "bytes": [
+        663408
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "gta_int.dxt.toc",
+      "path": "texdb/gta_int",
+      "bytes": [
+        10132
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "gta_int.txt",
+      "path": "texdb/gta_int",
+      "bytes": [
+        174099
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "gta_int.unc.tmb",
+      "path": "texdb/gta_int",
+      "bytes": [
+        663408
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "gta_int.img",
+      "path": "texdb",
+      "bytes": [
+        44836864
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "menu.dxt.dat",
+      "path": "texdb/menu",
+      "bytes": [
+        5187414
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "menu.dxt.tmb",
+      "path": "texdb/menu",
+      "bytes": [
+        992
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "menu.dxt.toc",
+      "path": "texdb/menu",
+      "bytes": [
+        176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "menu.etc.dat",
+      "path": "texdb/menu",
+      "bytes": [
+        6472908
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "menu.etc.tmb",
+      "path": "texdb/menu",
+      "bytes": [
+        992
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "menu.etc.toc",
+      "path": "texdb/menu",
+      "bytes": [
+        176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "menu.pvr.dat",
+      "path": "texdb/menu",
+      "bytes": [
+        6472908
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "menu.pvr.tmb",
+      "path": "texdb/menu",
+      "bytes": [
+        992
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "menu.pvr.toc",
+      "path": "texdb/menu",
+      "bytes": [
+        176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "menu.txt",
+      "path": "texdb/menu",
+      "bytes": [
+        3147
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "menu.unc.tmb",
+      "path": "texdb/menu",
+      "bytes": [
+        992
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "mobile.dxt.dat",
+      "path": "texdb/mobile",
+      "bytes": [
+        7267946
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "mobile.dxt.tmb",
+      "path": "texdb/mobile",
+      "bytes": [
+        3940
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "mobile.dxt.toc",
+      "path": "texdb/mobile",
+      "bytes": [
+        792
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "mobile.txt",
+      "path": "texdb/mobile",
+      "bytes": [
+        14502
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "mobile.unc.tmb",
+      "path": "texdb/mobile",
+      "bytes": [
+        3940
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "player.pvr.dat",
+      "path": "texdb/player",
+      "bytes": [
+        6569414
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "player.pvr.tmb",
+      "path": "texdb/player",
+      "bytes": [
+        6940
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "player.pvr.toc",
+      "path": "texdb/player",
+      "bytes": [
+        1580
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "player.txt",
+      "path": "texdb/player",
+      "bytes": [
+        27810
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 33,
+      "name": "player.img",
+      "path": "texdb",
+      "bytes": [
+        16412672
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "playerhi.pvr.dat",
+      "path": "texdb/playerhi",
+      "bytes": [
+        27658902
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "playerhi.pvr.tmb",
+      "path": "texdb/playerhi",
+      "bytes": [
+        6940
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "playerhi.pvr.toc",
+      "path": "texdb/playerhi",
+      "bytes": [
+        1580
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "playerhi.txt",
+      "path": "texdb/playerhi",
+      "bytes": [
+        28087
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "samp.dxt.dat",
+      "path": "texdb/samp",
+      "bytes": [
+        22144848
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "samp.dxt.tmb",
+      "path": "texdb/samp",
+      "bytes": [
+        21376
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "samp.dxt.toc",
+      "path": "texdb/samp",
+      "bytes": [
+        6176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "samp.etc.dat",
+      "path": "texdb/samp",
+      "bytes": [
+        33279656
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "samp.etc.tmb",
+      "path": "texdb/samp",
+      "bytes": [
+        21376
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "samp.etc.toc",
+      "path": "texdb/samp",
+      "bytes": [
+        6176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "samp.pvr.dat",
+      "path": "texdb/samp",
+      "bytes": [
+        13894248
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "samp.pvr.tmb",
+      "path": "texdb/samp",
+      "bytes": [
+        21376
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 9,
+      "name": "samp.pvr.toc",
+      "path": "texdb/samp",
+      "bytes": [
+        6176
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 10,
+      "name": "samp.txt",
+      "path": "texdb/samp",
+      "bytes": [
+        89582
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 11,
+      "name": "samp.unc.dat",
+      "path": "texdb/samp",
+      "bytes": [
+        33150952
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 12,
+      "name": "samp.unc.tmb",
+      "path": "texdb/samp",
+      "bytes": [
+        22528
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 13,
+      "name": "samp.unc.toc",
+      "path": "texdb/samp",
+      "bytes": [
+        6156
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 51,
+      "name": "samp.img",
+      "path": "texdb",
+      "bytes": [
+        36902912
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 52,
+      "name": "SAMPCOL.img",
+      "path": "texdb",
+      "bytes": [
+        4253696
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 1,
+      "name": "txd.360.dat",
+      "path": "texdb/txd",
+      "bytes": [
+        7625578
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 2,
+      "name": "txd.360.tmb",
+      "path": "texdb/txd",
+      "bytes": [
+        31028
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 3,
+      "name": "txd.360.toc",
+      "path": "texdb/txd",
+      "bytes": [
+        2376
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 4,
+      "name": "txd.dxt.dat",
+      "path": "texdb/txd",
+      "bytes": [
+        7625578
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 5,
+      "name": "txd.dxt.tmb",
+      "path": "texdb/txd",
+      "bytes": [
+        31028
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 6,
+      "name": "txd.dxt.toc",
+      "path": "texdb/txd",
+      "bytes": [
+        2376
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 7,
+      "name": "txd.txt",
+      "path": "texdb/txd",
+      "bytes": [
+        43193
+      ],
+      "gpu": ""
+    },
+    {
+      "id": 8,
+      "name": "txd.unc.tmb",
+      "path": "texdb/txd",
+      "bytes": [
+        59636
+      ],
+      "gpu": ""
+    }
+  ],
+  "cacheMode": [],
+  "projectName": "FX CITY RP",
+  "packageName": "com.fxcity.mobile",
+  "versionHash": "fx102",
+  "rss": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/news.json",
+  "cdnCache": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/files",
+  "cdnLauncher": "https://github.com/MestreAlipio/fxcity-launcher/releases/download/v1.0.0",
+  "filesContinue": [
+    "settings.ini",
+    "gta_sa.set",
+    "svconfig.ini"
+  ],
+  "launcher": {
+    "appVersion": "1.0.0",
+    "name": "FX_CITY.apk",
+    "hash": "",
+    "mtime": 1735689600,
+    "bytes": 26736640,
+    "size": "25 MB"
+  },
+  "servers": [
+    {
+      "id": 1,
+      "show": true,
+      "version": "1.0",
+      "icon": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/logo.png",
+      "events": [
         {
-            "id": 1,
-            "show": true,
-            "version": "1.0",
-            "icon": "https://raw.githubusercontent.com/MestreAlipio/fxcity-launcher/refs/heads/main/logo.png"
-            "events": [
-                {
-                    "title": "FX CITY v1.0",
-                    "style": "blue"
-                },
-                {
-                    "title": "Bonus Inicial",
-                    "style": "red"
-                }
-            ],
-            "slot": 100,
-            "bonus": true,
-            "name": "FX CITY ROLEPLAY - 01",
-            "description": "Servidor Oficial Brasileiro",
-            "address": "124.198.128.200:7009",
-            "sampVersion": "0.3.7"
+          "title": "FX CITY v1.0",
+          "style": "blue"
+        },
+        {
+          "title": "Bonus Inicial",
+          "style": "red"
         }
-    ]
+      ],
+      "slot": 100,
+      "bonus": true,
+      "name": "FX CITY ROLEPLAY - 01",
+      "description": "Servidor Oficial Brasileiro",
+      "address": "124.198.128.200:7009",
+      "sampVersion": "0.3.7"
+    }
+  ]
 }

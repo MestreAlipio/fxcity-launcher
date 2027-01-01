@@ -1,0 +1,19 @@
+{
+  "client": {
+    "server": {
+      "ip": "124.198.128.200",
+      "port": 7009
+    },
+    "password": ""
+  },
+  "launcher": {
+    "nickname": "Cidadao_FX",
+    "autoaim": false,
+    "timestamp": false,
+    "displayfps": false,
+    "fpslimit": 61,
+    "numstrings": 10,
+    "voice": true,
+    "fastconnect": true
+  }
+}

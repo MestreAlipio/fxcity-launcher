@@ -1,0 +1,39 @@
+Jekmant's library loaded! Build time: Feb  4 2021 19:29:25
+libGTASA.so image base address: 0xC1D93000
+Load libSAMP.so successfully
+libSAMP.so image base address: 0xC1249000
+libJEKM.so image base address: 0xC145B000
+libc.so image base address: 0xECD03000
+Loading SA-MP
+Loading Voice Library
+Initializing trampolines for SAMP...
+Initializing trampolines for GTA...
+Initializing RenderWare..
+Initializing SpecialHooks...
+Initializing HookNetRPC...
+Initializing Patches...
+Initializing SAMP..
+Storage: /storage/emulated/0/Android/data/ru.unisamp_mobile.game/files/
+ReadSettingFile Hook...
+Initializing GUI...
+Initializing GUI..
+GUI | Display size: 2156.000000, 1080.000000
+GUI | Scale factor: 1.122917, 1.000000 Font size: 30.000000
+GUI | Loading font: arial_bold.ttf
+GUI | ImFont pointer = 0xE2EA28E0
+GetTexture: speaker
+GetTexture: voicepassive
+GetTexture: voiceactive
+GetTexture: voicemuted
+Starting game...
+Load GButton
+GetTexture: gtexture
+Tab initialized.
+GUI | CreateDeviceObjects.
+GUI | Font atlas width: 512, height: 512, depth: 32
+GUI | Vertex buffer reallocated. Size: 5000
+RegisterRPCs...
+RPC: InitGame
+CLocalPlayer::Spawn Hook...
+CLocalPlayer::Spawn Hook...
+CLocalPlayer::Spawn Hook...
